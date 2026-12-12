@@ -16,6 +16,7 @@ From a local checkout, run `npx skills add .` in the repo root.
 
 ## Skills
 
+- [refine-taste](skills/refine-taste/SKILL.md) — Bring a taste canvas closer to the original, one version at a time, on its own or from your comments. Needs extract-taste.
 - [extract-taste](skills/extract-taste/SKILL.md) — Turn a site, image or video into a canvas of its taste: palette, fonts, type and key elements, rebuilt in real code.
 - [session-reels](skills/session-reels/SKILL.md) — Turn past coding-agent sessions into a swipeable feed of short reels.
 - [filming-software](skills/filming-software/SKILL.md) — Make product films with camera moves, hard cuts, and frame-by-frame rendering.

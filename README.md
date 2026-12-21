@@ -16,6 +16,7 @@ From a local checkout, run `npx skills add .` in the repo root.
 
 ## Skills
 
+- [find-references](skills/find-references/SKILL.md) — Search references for an image, site or brief, each linked to its source, on a canvas.
 - [refine-taste](skills/refine-taste/SKILL.md) — Bring a taste canvas closer to the original, one version at a time, on its own or from your comments. Needs extract-taste.
 - [extract-taste](skills/extract-taste/SKILL.md) — Turn a site, image or video into a canvas of its taste: palette, fonts, type and key elements, rebuilt in real code.
 - [session-reels](skills/session-reels/SKILL.md) — Turn past coding-agent sessions into a swipeable feed of short reels.
